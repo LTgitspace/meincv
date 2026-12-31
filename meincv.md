@@ -21,10 +21,6 @@ Ho Chi Minh City, Vietnam | tuannleeeee@gmail.com | +84 94 123 7430 | [LinkedIn]
 * Solo dev for store management agent.
 * DevOps for products.
 
-**Artist Voting Platform Startup (Discontinued)** | Ho Chi Minh City, Vietnam
-*Backend* | Oct 2025 – Nov 2025
-* Built a backend with multi-layer caching; sustained 600 read/1,000 write RPS on 20 USD infra.
-
 **AWS Vietnam** | Ho Chi Minh City, Vietnam
 *FCAJ Internship* | Sep 2025 – Dec 2025
 * Led a peer team deploying a cloud-native microservice app on AWS with automated CI/CD.
