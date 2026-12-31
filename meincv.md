@@ -37,5 +37,5 @@ Ho Chi Minh City, Vietnam | tuannleeeee@gmail.com | +84 94 123 7430 | [LinkedIn]
 * **AI & Agent:** MCP, VLM integration, RAG, Harness engineering, TSFM.
 
 ## EDUCATION & CERTIFICATIONS
-**FPT University (FPTU)** | Ho Chi Minh City, Vietnam — *Bachelor of Science in Software Engineering* | Expected Graduation: Dec 2026
+**FPT University (FPTU)** | Ho Chi Minh City, Vietnam — *Bachelor of Science in Software Engineering* | Graduated: Dec 2026
 * **IELTS 7.0** – English Language Proficiency
